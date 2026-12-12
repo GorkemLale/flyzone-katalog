@@ -1,0 +1,82 @@
+{
+  "company": {
+    "name": "FLYZONE",
+    "slogan": "Master the Sky",
+    "country": "Türkiye",
+    "logo": "assets/images/logo.webp",
+    "logoMark": "assets/images/logo-mark.webp",
+    "about": "FLYZONE is a leading developer of cutting-edge drone technology. Our expertise lies in engineering high-performance flight systems and integrated software solutions, providing the tools necessary for safer, smarter, and more efficient aerial operations.",
+    "contact": {
+      "phone": "+90 536 697 62 22",
+      "whatsapp": "+90 536 697 62 22",
+      "email": "flyzoneproteam@gmail.com",
+      "website": "www.flyzone.pro",
+      "address": "Zaim Teknopark, Sabahattin Zaim University, Halkalı Merkez Mah., Küçükçekmece / İstanbul"
+    },
+    "social": [
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/company/flyzone20" },
+      { "name": "X", "url": "https://x.com/flyzonepro" },
+      { "name": "Facebook", "url": "https://www.facebook.com/people/FlyZone/61566342732889/" },
+      { "name": "TikTok", "url": "https://www.tiktok.com/@flyzo_ne20" }
+    ]
+  },
+
+  "hero": {
+    "title": "Smart Navigation Beyond GPS",
+    "text": "Advanced UAV platform for GPS-denied environments",
+    "productId": "hur-uav-01",
+    "image": { "src": "assets/images/hur-uav-01-front.webp", "alt": "HUR-UAV-01 quadcopter standing on a paved area", "focus": "50% 78%" }
+  },
+
+  "pdf": "assets/katalog.pdf",
+
+  "categories": [
+    { "id": "uav-platforms", "name": "UAV Platforms" },
+    { "id": "gps-denied", "name": "GPS-Denied Navigation", "text": "Precision stabilization without relying on GPS" },
+    { "id": "ai-vision", "name": "AI Detection & Tracking", "text": "Intelligent visual awareness" },
+    { "id": "engineering", "name": "Engineering & Reliability", "text": "Designed for demanding field conditions" }
+  ],
+
+  "products": [
+    {
+      "id": "hur-uav-01",
+      "name": "HUR-UAV-01",
+      "category": "uav-platforms",
+      "summary": "An intelligent multirotor platform engineered for stable, precise operation where GPS signals are unavailable or unreliable.",
+      "description": "HUR-UAV-01 is an intelligent multirotor platform engineered for stable, precise operation where GPS signals are unavailable or unreliable. Its sensor-fusion architecture combines optical flow, LiDAR, barometric and inertial data to support controlled flight in demanding environments.",
+      "images": [
+        { "src": "assets/images/hur-uav-01-side.webp", "thumb": "assets/images/hur-uav-01-side-sm.webp", "alt": "HUR-UAV-01 on paving stones, seen from the side", "focus": "50% 50%" },
+        { "src": "assets/images/hur-uav-01-front.webp", "thumb": "assets/images/hur-uav-01-front-sm.webp", "alt": "HUR-UAV-01 on paving stones, seen from the front", "focus": "50% 72%" },
+        { "src": "assets/images/hur-uav-01-field.webp", "thumb": "assets/images/hur-uav-01-field-sm.webp", "alt": "HUR-UAV-01 standing on dry grass in a field", "focus": "50% 62%" }
+      ],
+      "specs": [
+        { "label": "Flight time", "value": "Up to 17 min", "highlight": true },
+        { "label": "Operational range", "value": "Up to 2.5 km", "highlight": true },
+        { "label": "Max altitude", "value": "150 m", "highlight": true },
+        { "label": "Max take-off weight (MTOW)", "value": "3.5 kg", "highlight": true },
+        { "label": "Net weight", "value": "3 kg" },
+        { "label": "Flight speed", "value": "2.5 m/s" },
+        { "label": "Optical flow range", "value": "Up to 35 m" },
+        { "label": "Operating temperature", "value": "-20 °C to +35 °C" }
+      ],
+      "applications": ["Search & Rescue", "Urban Operations", "GPS-Denied Environments"],
+      "advantages": ["Low SWaP", "Easy integration", "Dual-mode operation", "Fastest delivery in 3 days"],
+      "features": ["optical-flow", "lidar", "ekf", "sensor-fusion", "jamming", "ai-detection", "dual-imu", "stm32", "vibration", "open-source", "dual-mode", "battery"]
+    }
+  ],
+
+  "features": [
+    { "id": "optical-flow", "category": "gps-denied", "name": "Optical Flow Camera", "text": "Tracks ground motion frame-by-frame; effective optical-flow ceiling up to 35 m.", "icon": "assets/images/icons/optical-flow.webp" },
+    { "id": "lidar", "category": "gps-denied", "name": "LiDAR Distance Sensor", "text": "High-speed altitude measurement from 0.1 m to 40 m.", "icon": "assets/images/icons/lidar.webp" },
+    { "id": "ekf", "category": "gps-denied", "name": "Improved EKF", "text": "Fuses optical flow, barometer and magnetometer data to reduce IMU drift and support position hold.", "icon": "assets/images/icons/ekf.webp" },
+    { "id": "sensor-fusion", "category": "gps-denied", "name": "Sensor Fusion", "text": "Multi-sensor integration: camera, barometer, magnetometer and IMU.", "icon": "assets/images/icons/sensor-fusion.webp" },
+    { "id": "jamming", "category": "gps-denied", "name": "Immune to GPS Jamming", "text": "No external signals required.", "icon": "assets/images/icons/jamming.webp" },
+    { "id": "ai-detection", "category": "ai-vision", "name": "AI Object Detection & Tracking", "text": "Integrated AI vision supports automatic object detection and tracking, with reported confidence levels up to 75% depending on target, scene and model configuration.", "note": "Actual performance varies by scene and target.", "icon": "assets/images/icons/ai-detection.webp" },
+    { "id": "dual-imu", "category": "engineering", "name": "Dual-IMU", "text": "Redundant inertial sensing for robust flight-state estimation.", "icon": "assets/images/icons/dual-imu.webp" },
+    { "id": "stm32", "category": "engineering", "name": "STM32 Flight Controller", "text": "Fast embedded processing for real-time flight control.", "icon": "assets/images/icons/stm32.webp" },
+    { "id": "vibration", "category": "engineering", "name": "Dual Vibration Isolation", "text": "Dedicated damping for the flight controller.", "icon": "assets/images/icons/vibration.webp" },
+    { "id": "open-source", "category": "engineering", "name": "Open-Source Hardware", "text": "Flexible architecture for modification.", "icon": "assets/images/icons/open-source.webp" },
+    { "id": "dual-mode", "category": "engineering", "name": "Dual Mode", "text": "Operate with GPS or in GPS-denied mode according to the scenario.", "icon": "assets/images/icons/dual-mode.webp" },
+    { "id": "battery", "category": "engineering", "name": "Rapid Battery Swap", "text": "Integrated battery locking and quick-change workflow.", "icon": "assets/images/icons/battery.webp" }
+  ]
+}

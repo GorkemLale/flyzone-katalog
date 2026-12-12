@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLYZONE Product Catalog</title>
+  <meta name="description" content="FLYZONE product catalog: HUR-UAV-01, an advanced UAV platform for GPS-denied environments.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to catalog</a>
+
+  <header class="bar">
+    <a class="brand" href="#top">
+      <img src="assets/images/logo-mark.webp" alt="" width="240" height="109">
+      <span data-company="name">FLYZONE</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#catalog">Catalog</a>
+      <a class="nav-wide" href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero"></section>
+
+    <section class="catalog wrap" id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Catalog</h2>
+      <form class="tools" id="tools" role="search">
+        <label class="search">
+          <span class="vh">Search products and technologies</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input type="search" id="search" placeholder="Search products and technologies" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </form>
+      <p class="vh" id="count" role="status"></p>
+      <div id="results"><p class="loading">Loading catalog…</p></div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title"></section>
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title"></section>
+  </main>
+
+  <footer class="foot wrap" id="foot"></footer>
+
+  <dialog class="detail" id="detail" aria-labelledby="detail-title"></dialog>
+
+  <noscript><p class="wrap">This catalog needs JavaScript. You can <a href="assets/katalog.pdf">open the PDF catalog</a> instead.</p></noscript>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
